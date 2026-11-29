@@ -320,7 +320,6 @@ margin-top: 10px;
     flex: 0 0 28%;
     text-align: center;
     margin-right: 30px;
-    background-color: ;
      border:2px solid gray;
         padding: 80px;
    height:480px;
@@ -440,7 +439,6 @@ margin-top: 40px;
 }
 
 .Hermosa {
-    float: ;
      position: absolute;          /* Saca la imagen del flujo normal */
   top: -200px;                  /* Sube la imagen para que quede "casi encima" */
   left: 60%;                   /* La mueve al centro horizontal */
