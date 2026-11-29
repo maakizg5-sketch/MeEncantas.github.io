@@ -395,7 +395,7 @@ margin-bottom: 10px;
 
  background-image:
       
-        url("../img2/imagen1Pa-02.png");
+        url("imagen1Pa-02.png");
 
    
     background-size: cover;
@@ -631,7 +631,7 @@ height: auto;
             rgba(0, 0, 0, 0.65) 0%,
             transparent 75%
         ),
-        url("../img2/prueba22_Mesa de trabajo 1.jpg");
+        url("prueba22_Mesa de trabajo 1.jpg");
 
     background-size: cover;
     background-position: center top;
